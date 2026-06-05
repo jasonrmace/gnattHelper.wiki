@@ -6,3 +6,4 @@ Here are a list of features that we are wanting to add:
 * Add sorting options for both Project lists, task lists and your tasks.
 * Setup alerts for tasks that are coming up to thier end date and are not started or not at a certain percentage.
 * Add way to add vacation
+* Create Outlook Calendar Events for tasks
